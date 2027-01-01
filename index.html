@@ -1,0 +1,307 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon Clone - Online Shopping</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- MAIN HEADER -->
+    <header class="main-header">
+        <div class="logo">
+            amazon<span>.in</span>
+            <small>Shopping made simple</small>
+        </div>
+
+        <div class="delivery">
+            <small>Deliver to</small>
+            <strong>India</strong>
+        </div>
+
+        <div class="search-bar">
+            <select aria-label="Search category">
+                <option>All</option>
+                <option>Electronics</option>
+                <option>Fashion</option>
+                <option>Home</option>
+                <option>Books</option>
+            </select>
+            <input type="text" placeholder="Search Amazon Clone">
+            <button aria-label="Search">⌕</button>
+        </div>
+
+        <div class="header-option">
+            <small>Hello, sign in</small>
+            <strong>Account & Lists</strong>
+        </div>
+
+        <div class="header-option">
+            <small>Returns</small>
+            <strong>& Orders</strong>
+        </div>
+
+        <div class="cart">
+            <span>🛒</span>
+            <strong>Cart</strong>
+        </div>
+    </header>
+
+    <!-- NAVIGATION BAR -->
+    <nav class="navbar">
+        <a href="#categories">☰ All</a>
+        <a href="#deals">Today's Deals</a>
+        <a href="#electronics">Electronics</a>
+        <a href="#fashion">Fashion</a>
+        <a href="#home">Home & Kitchen</a>
+        <a href="#books">Books</a>
+        <a href="#footer">Customer Service</a>
+    </nav>
+
+    <!-- HERO BANNER -->
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <p class="hero-tag">WELCOME TO AMAZON CLONE</p>
+                <h1>Everything you need,<br>all in one place.</h1>
+                <p>Explore exciting deals across electronics, fashion and more.</p>
+                <a href="#deals" class="shop-button">Shop Now</a>
+            </div>
+        </section>
+
+        <!-- CATEGORY SECTION -->
+        <section class="section" id="categories">
+            <h2>Explore Our Categories</h2>
+
+            <div class="category-grid">
+                <a href="#electronics" class="category-card">
+                    <img src="https://images.unsplash.com/photo-1498049794561-7780e7231661?w=500" alt="Electronics">
+                    <h3>Electronics</h3>
+                    <p>Explore gadgets</p>
+                </a>
+
+                <a href="#fashion" class="category-card">
+                    <img src="https://images.unsplash.com/photo-1445205170230-053b83016050?w=500" alt="Fashion">
+                    <h3>Fashion</h3>
+                    <p>Upgrade your style</p>
+                </a>
+
+                <a href="#home" class="category-card">
+                    <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=500" alt="Home">
+                    <h3>Home & Kitchen</h3>
+                    <p>Make life better</p>
+                </a>
+
+                <a href="#books" class="category-card">
+                    <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=500" alt="Books">
+                    <h3>Books</h3>
+                    <p>Discover new stories</p>
+                </a>
+            </div>
+        </section>
+
+        <!-- TODAY'S DEALS -->
+        <section class="section deals-section" id="deals">
+            <div class="section-heading">
+                <h2>Today's Best Deals</h2>
+                <a href="#electronics">Explore all deals →</a>
+            </div>
+
+            <div class="product-grid">
+
+                <article class="product-card">
+                    <span class="discount">-25%</span>
+                    <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500" alt="Wireless headphones">
+                    <h3>Wireless Headphones</h3>
+                    <p class="rating">★★★★☆ <span>4.2</span></p>
+                    <p class="price">₹1,499 <del>₹1,999</del></p>
+                    <p class="delivery-text">FREE delivery</p>
+                    <button class="add-button">Add to Cart</button>
+                </article>
+
+                <article class="product-card">
+                    <span class="discount">-20%</span>
+                    <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500" alt="Smart watch">
+                    <h3>Premium Smart Watch</h3>
+                    <p class="rating">★★★★☆ <span>4.1</span></p>
+                    <p class="price">₹2,399 <del>₹2,999</del></p>
+                    <p class="delivery-text">FREE delivery</p>
+                    <button class="add-button">Add to Cart</button>
+                </article>
+
+                <article class="product-card">
+                    <span class="discount">-30%</span>
+                    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500" alt="Sports shoes">
+                    <h3>Running Sports Shoes</h3>
+                    <p class="rating">★★★★★ <span>4.5</span></p>
+                    <p class="price">₹1,749 <del>₹2,499</del></p>
+                    <p class="delivery-text">FREE delivery</p>
+                    <button class="add-button">Add to Cart</button>
+                </article>
+
+                <article class="product-card">
+                    <span class="discount">-15%</span>
+                    <img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=500" alt="Book">
+                    <h3>Best Seller Book</h3>
+                    <p class="rating">★★★★☆ <span>4.3</span></p>
+                    <p class="price">₹425 <del>₹499</del></p>
+                    <p class="delivery-text">FREE delivery</p>
+                    <button class="add-button">Add to Cart</button>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- ELECTRONICS -->
+        <section class="section" id="electronics">
+            <div class="section-heading">
+                <h2>Top Electronics</h2>
+                <a href="#categories">See more →</a>
+            </div>
+
+            <div class="product-grid">
+
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500" alt="Headphones">
+                    <h3>Bluetooth Headphones</h3>
+                    <p class="rating">★★★★☆ <span>4.2</span></p>
+                    <p class="price">₹1,499</p>
+                    <button class="add-button">Add to Cart</button>
+                </article>
+
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=500" alt="Smartphone">
+                    <h3>Latest Smartphone</h3>
+                    <p class="rating">★★★★★ <span>4.6</span></p>
+                    <p class="price">₹14,999</p>
+                    <button class="add-button">Add to Cart</button>
+                </article>
+
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500" alt="Watch">
+                    <h3>Smart Watch</h3>
+                    <p class="rating">★★★★☆ <span>4.1</span></p>
+                    <p class="price">₹2,399</p>
+                    <button class="add-button">Add to Cart</button>
+                </article>
+
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1525547719571-a2d4ac8945e2?w=500" alt="Laptop">
+                    <h3>Modern Laptop</h3>
+                    <p class="rating">★★★★☆ <span>4.4</span></p>
+                    <p class="price">₹49,999</p>
+                    <button class="add-button">Add to Cart</button>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- FASHION -->
+        <section class="section" id="fashion">
+            <div class="section-heading">
+                <h2>Fashion & Lifestyle</h2>
+                <a href="#categories">See more →</a>
+            </div>
+
+            <div class="product-grid">
+
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500" alt="T-shirt">
+                    <h3>Casual Cotton T-Shirt</h3>
+                    <p class="rating">★★★★☆ <span>4.0</span></p>
+                    <p class="price">₹599</p>
+                    <button class="add-button">Add to Cart</button>
+                </article>
+
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500" alt="Shoes">
+                    <h3>Sports Sneakers</h3>
+                    <p class="rating">★★★★★ <span>4.5</span></p>
+                    <p class="price">₹1,749</p>
+                    <button class="add-button">Add to Cart</button>
+                </article>
+
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=500" alt="Bag">
+                    <h3>Everyday Handbag</h3>
+                    <p class="rating">★★★★☆ <span>4.2</span></p>
+                    <p class="price">₹1,199</p>
+                    <button class="add-button">Add to Cart</button>
+                </article>
+
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500" alt="Watch">
+                    <h3>Classic Wrist Watch</h3>
+                    <p class="rating">★★★★☆ <span>4.3</span></p>
+                    <p class="price">₹1,899</p>
+                    <button class="add-button">Add to Cart</button>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- HOME AND BOOKS -->
+        <section class="extra-sections">
+            <div class="extra-card" id="home">
+                <h2>Home & Kitchen</h2>
+                <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=700" alt="Modern home interior">
+                <p>Bring comfort and style to your home.</p>
+                <a href="#categories">Explore products →</a>
+            </div>
+
+            <div class="extra-card" id="books">
+                <h2>Books & Learning</h2>
+                <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=700" alt="Bookshelf">
+                <p>Find your next favourite book.</p>
+                <a href="#categories">Explore books →</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer id="footer">
+        <a href="#" class="back-top">Back to top ↑</a>
+
+        <div class="footer-content">
+            <div>
+                <h3>Get to Know Us</h3>
+                <a href="#footer">About Us</a>
+                <a href="#footer">Careers</a>
+                <a href="#footer">Press Releases</a>
+            </div>
+
+            <div>
+                <h3>Connect with Us</h3>
+                <a href="#footer">Facebook</a>
+                <a href="#footer">Instagram</a>
+                <a href="#footer">Twitter</a>
+            </div>
+
+            <div>
+                <h3>Make Money with Us</h3>
+                <a href="#footer">Sell on our website</a>
+                <a href="#footer">Advertise Products</a>
+                <a href="#footer">Become a Partner</a>
+            </div>
+
+            <div>
+                <h3>Let Us Help You</h3>
+                <a href="#footer">Your Account</a>
+                <a href="#footer">Your Orders</a>
+                <a href="#footer">Help</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <h2>amazon.in</h2>
+            <p>Amazon Clone - Educational HTML & CSS Project</p>
+            <p>Created for academic purposes. Not affiliated with Amazon.</p>
+            <p>© 2027 Amazon Clone Project</p>
+        </div>
+    </footer>
+
+</body>
+</html>
+x   
